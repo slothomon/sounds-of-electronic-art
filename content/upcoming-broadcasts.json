@@ -1,14 +1,16 @@
 [
   {
+    "id": "broadcast-2026-12-19",
     "date": "2026-12-19T21:00:00",
     "episode_number": 103,
-    "title_de": "sounds of electronic art",
-    "title_en": "sounds of electronic art",
-    "details_de": "Drei Stunden elektronische Musik. Live auf Radio Blau.",
-    "details_en": "Three hours of electronic music. Live on Radio Blau.",
-    "id": "broadcast-2026-12-19"
+    "title_de": "Clear Memory",
+    "title_en": "Clear Memory",
+    "details_de": "Wer Electro mag, kommt in Leipzig nicht an der Crew und dem Label Clear Memory vorbei. Wir freuen uns dementsprechend sehr, einige davon morgen im Radio begrüßen.",
+    "details_en": "If you are into electro, there's no getting around the Leipzig-based crew and label Clear Memory.  So naturally we are very excited to welcome some of them onto our radio show tomorrow.",
+    "image": "/assets/images/uploads/clear-memory.jpg"
   },
   {
+    "id": "broadcast-2027-02-13",
     "date": "2027-02-13T21:00:00",
     "episode_number": 104,
     "title_de": "Credit 00",
@@ -21,44 +23,43 @@
         "url": "https://de.ra.co/dj/credit00",
         "primary": false
       }
-    ],
-    "id": "broadcast-2027-02-13"
+    ]
   },
   {
+    "id": "broadcast-2027-04-10",
     "date": "2027-04-10T21:00:00",
     "episode_number": 105,
     "title_de": "sounds of electronic art",
     "title_en": "sounds of electronic art",
     "details_de": "Drei Stunden elektronische Musik. Live auf Radio Blau.",
-    "details_en": "Three hours of electronic music. Live on Radio Blau.",
-    "id": "broadcast-2027-04-10"
+    "details_en": "Three hours of electronic music. Live on Radio Blau."
   },
   {
+    "id": "broadcast-2027-06-05",
     "date": "2027-06-05T21:00:00",
     "episode_number": 106,
     "title_de": "sounds of electronic art",
     "title_en": "sounds of electronic art",
     "details_de": "Drei Stunden elektronische Musik. Live auf Radio Blau.",
-    "details_en": "Three hours of electronic music. Live on Radio Blau.",
-    "id": "broadcast-2027-06-05"
+    "details_en": "Three hours of electronic music. Live on Radio Blau."
   },
   {
+    "id": "broadcast-2027-07-31",
     "date": "2027-07-31T21:00:00",
     "episode_number": 107,
     "title_de": "sounds of electronic art",
     "title_en": "sounds of electronic art",
     "details_de": "Drei Stunden elektronische Musik. Live auf Radio Blau.",
-    "details_en": "Three hours of electronic music. Live on Radio Blau.",
-    "id": "broadcast-2027-07-31"
+    "details_en": "Three hours of electronic music. Live on Radio Blau."
   },
   {
+    "id": "broadcast-2027-09-25",
     "date": "2027-09-25T21:00:00",
     "episode_number": 108,
     "title_de": "sounds of electronic art",
     "title_en": "sounds of electronic art",
     "details_de": "Drei Stunden elektronische Musik. Live auf Radio Blau.",
-    "details_en": "Three hours of electronic music. Live on Radio Blau.",
-    "id": "broadcast-2027-09-25"
+    "details_en": "Three hours of electronic music. Live on Radio Blau."
   },
   {
     "id": "broadcast-2027-11-20",

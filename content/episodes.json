@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-19",
+    "episode_number": 103,
+    "title_de": "Clear Memory",
+    "title_en": "Clear Memory",
+    "episode_id": "2026-12-19-clear-memory",
+    "redirect_from": [
+      "termine/broadcast-2026-12-19/"
+    ],
+    "announcement_de": "Wer Electro mag, kommt in Leipzig nicht an der Crew und dem Label Clear Memory vorbei.  \nWir freuen uns dementsprechend sehr, einige Mitglieder in unserer nächsten Radiosendung zu begrüßen.",
+    "announcement_en": "If you are into electro, there's no getting around the Leipzig-based crew and label Clear Memory.  So naturally we are very excited to welcome some of them onto our radio show tomorrow.",
+    "image": "/assets/images/uploads/clear-memory.jpg",
+    "links": [
+      {
+        "label_de": "Soundcloud",
+        "label_en": "Soundcloud",
+        "url": "https://soundcloud.com/clearmemory",
+        "primary": false
+      },
+      {
+        "label_de": "Bandcamp",
+        "label_en": "Bandcamp",
+        "url": "https://clearmemory.bandcamp.com/",
+        "primary": false
+      },
+      {
+        "label_de": "Insta",
+        "label_en": "Insta",
+        "url": "https://www.instagram.com/clear_memory/",
+        "primary": false
+      }
+    ]
+  },
+  {
     "date": "2026-10-24",
     "episode_number": 102,
     "title_de": "philipp rmke",
